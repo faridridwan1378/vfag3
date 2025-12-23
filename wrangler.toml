@@ -1,0 +1,8 @@
+# Cloudflare Pages + Functions config
+# Dipakai agar Cloudflare Pages tahu asset output directory project ini.
+name = "varsha-fruits-and-goods"
+compatibility_date = "2025-01-01"
+
+# Karena project ini static (index.html di root) + Pages Functions di /functions,
+# output directory = root repo.
+pages_build_output_dir = "."

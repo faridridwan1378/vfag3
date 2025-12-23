@@ -1,0 +1,20 @@
+{
+  "name": "varsha-fruits-and-goods",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Varsha Fruits and Goods - Marketplace (static) + Cloudflare Pages Functions proxy (JSONBin).",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node --input-type=module -e \"import fs from 'fs'; fs.mkdirSync('dist',{recursive:true}); fs.copyFileSync('index.html','dist/index.html'); console.log('Static build: dist/index.html generated');\"",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
